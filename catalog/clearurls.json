@@ -1,11 +1,11 @@
 {
-  "version": "3da8352efd7e",
-  "generatedAt": "2026-11-19T13:26:31.388Z",
+  "version": "223918aea9bd",
+  "generatedAt": "2026-12-08T15:39:21.962Z",
   "sources": [
     {
       "name": "clearurls",
-      "version": "3da8352efd7e",
-      "hash": "3da8352efd7e7acf07b365cb3d3631745d231e698e4e0063e07232989e3fbee3",
+      "version": "223918aea9bd",
+      "hash": "223918aea9bd2a78e78819c6f54f76845ee05bf74037bfcd7211a0e0e47001c8",
       "license": "LGPL-3.0-only",
       "upstream": "https://rules2.clearurls.xyz/data.minify.json"
     }
@@ -6352,7 +6352,9 @@
       "urlPattern": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com",
       "pattern": "^https?:\\/\\/(?:[a-z0-9.-]*\\.)?linkedin\\.com\\/(?:redir\\/redirect|safety\\/go)\\/?\\?(?:url=|[^#]*?&url=)(https?(?::|%3[Aa])(?:\\/|%2[Ff]){2}[^&#]+)",
       "captureGroup": 1,
-      "exceptions": []
+      "exceptions": [
+        "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com\\/flagship-web\\/jobs\\/search-results\\/"
+      ]
     },
     {
       "kind": "strip-param",
@@ -6360,7 +6362,9 @@
       "provider": "LinkedIn",
       "urlPattern": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com",
       "paramPattern": "refId",
-      "exceptions": [],
+      "exceptions": [
+        "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com\\/flagship-web\\/jobs\\/search-results\\/"
+      ],
       "isReferralMarketing": false
     },
     {
@@ -6369,7 +6373,9 @@
       "provider": "LinkedIn",
       "urlPattern": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com",
       "paramPattern": "trk",
-      "exceptions": [],
+      "exceptions": [
+        "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com\\/flagship-web\\/jobs\\/search-results\\/"
+      ],
       "isReferralMarketing": false
     },
     {
@@ -6378,7 +6384,9 @@
       "provider": "LinkedIn",
       "urlPattern": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com",
       "paramPattern": "li[a-z]{2}",
-      "exceptions": [],
+      "exceptions": [
+        "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com\\/flagship-web\\/jobs\\/search-results\\/"
+      ],
       "isReferralMarketing": false
     },
     {
@@ -6387,7 +6395,9 @@
       "provider": "LinkedIn",
       "urlPattern": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com",
       "paramPattern": "trackingId",
-      "exceptions": [],
+      "exceptions": [
+        "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com\\/flagship-web\\/jobs\\/search-results\\/"
+      ],
       "isReferralMarketing": false
     },
     {
