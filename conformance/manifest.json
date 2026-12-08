@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-19T13:26:31.388Z",
+  "generatedAt": "2026-12-08T15:39:21.962Z",
   "catalog": {
-    "version": "merged(3da8352efd7e,3557b4bcc03b,61578ba740b7)",
-    "generatedAt": "2026-11-19T13:26:31.388Z",
+    "version": "merged(223918aea9bd,3557b4bcc03b,61578ba740b7)",
+    "generatedAt": "2026-12-08T15:39:21.962Z",
     "sources": [
       {
         "name": "clearurls",
-        "version": "3da8352efd7e",
-        "hash": "3da8352efd7e7acf07b365cb3d3631745d231e698e4e0063e07232989e3fbee3",
+        "version": "223918aea9bd",
+        "hash": "223918aea9bd2a78e78819c6f54f76845ee05bf74037bfcd7211a0e0e47001c8",
         "license": "LGPL-3.0-only",
         "upstream": "https://rules2.clearurls.xyz/data.minify.json"
       },
