@@ -127,6 +127,7 @@ function parseLine(rawLine: string): ParsedRule | null {
   const modifiers = parseModifiers(line.slice(modifierIndex + 1));
   let pattern: { paramPattern?: string; valuePattern?: string } | null;
   if (keep) {
+    if (!keepAppliesToLinks(modifiers)) return null;
     const value = modifiers.get('removeparam');
     if (value === undefined) return null;
     pattern = value === '' ? {} : parseRemoveParam(value);
@@ -158,12 +159,22 @@ function parseLine(rawLine: string): ParsedRule | null {
   // unreviewed changed defaults (`||amazon.*^$removeparam=tag`
   // stripped affiliate tags that are kept unless stripReferralMarketing is on).
   const domain = keep ? domainPattern : legacyDomainPattern;
-  const urlPattern =
-    positives.length > 0
-      ? positives.map(domain).join('|')
-      : keep
-        ? prefixPattern(prefix)
-        : legacyPrefixPattern(prefix);
+  let urlPattern: string | undefined;
+  if (keep && positives.length > 0 && prefix) {
+    // A keep rule wins over every strip rule of every source, so it must not
+    // be wider than in AdGuard. With no referrer, `domain=` of a removeparam
+    // rule matches the target host, and the rule applies only where the URL
+    // matches both the pattern and a listed domain.
+    const scoped = positives
+      .map((positive) => scopedPrefixPattern(prefix, positive))
+      .filter((scopedPattern) => scopedPattern !== undefined);
+    if (scoped.length === 0) return null;
+    urlPattern = scoped.join('|');
+  } else if (positives.length > 0) {
+    urlPattern = positives.map(domain).join('|');
+  } else {
+    urlPattern = keep ? prefixPattern(prefix) : legacyPrefixPattern(prefix);
+  }
   const parsed: ParsedRule = {
     kind: keep ? 'keep' : 'strip',
     exceptions: negatives.map(domain)
@@ -173,6 +184,81 @@ function parseLine(rawLine: string): ParsedRule | null {
   // A keep rule matches by name; AdGuard allowlists don't filter by value.
   if (pattern.valuePattern && !keep) parsed.valuePattern = pattern.valuePattern;
   return parsed;
+}
+
+/** Modifiers a keep rule can carry and still apply to a link with no referrer. */
+const KEEP_NEUTRAL_MODIFIERS = new Set([
+  'removeparam',
+  'domain',
+  'denyallow',
+  'important',
+  // A request without a referrer counts as first-party.
+  '~third-party',
+  '~3p',
+  'first-party',
+  '1p'
+]);
+
+/** Content types other than a page: a rule limited to them never sees a link. */
+const SUBRESOURCE_TYPES = new Set([
+  'subdocument',
+  'script',
+  'stylesheet',
+  'object',
+  'image',
+  'xmlhttprequest',
+  'xhr',
+  'media',
+  'font',
+  'websocket',
+  'ping',
+  'webrtc',
+  'other'
+]);
+
+/**
+ * Whether an `@@` rule still applies to a plain link: no app, no referrer, a
+ * page rather than a subresource. A keep rule that only applies inside an
+ * app (`$app=…`) or to XHRs would otherwise keep its params everywhere. An
+ * unknown modifier drops the rule too, since ignoring it could only widen it.
+ */
+function keepAppliesToLinks(modifiers: Map<string, string>): boolean {
+  for (const [name, value] of modifiers) {
+    if (KEEP_NEUTRAL_MODIFIERS.has(name)) continue;
+    // `$app=~a|~b` applies everywhere outside those apps.
+    if (name === 'app' && value.split('|').every((app) => app.startsWith('~'))) continue;
+    if (name.startsWith('~') && SUBRESOURCE_TYPES.has(name.slice(1))) continue;
+    return false;
+  }
+  return true;
+}
+
+/**
+ * The URLs that match both `prefix` and the host `domain` (or a subdomain),
+ * or undefined when none can.
+ */
+function scopedPrefixPattern(prefix: string, domain: string): string | undefined {
+  if (prefix.startsWith('||')) {
+    // `||host/path`: the request host must sit under both `host` and `domain`,
+    // so the narrower of the two scopes the rule, if one contains the other.
+    const rest = prefix.slice(2);
+    const cut = rest.search(/[/^?]/);
+    const host = (cut === -1 ? rest : rest.slice(0, cut)).toLowerCase();
+    const tail = cut === -1 ? '' : rest.slice(cut);
+    const target = domain.toLowerCase();
+    if (host.includes('*') || target.includes('*')) {
+      return host === target ? prefixPattern(prefix) : undefined;
+    }
+    if (target === host || target.endsWith(`.${host}`)) return prefixPattern(`||${target}${tail}`);
+    if (host.endsWith(`.${target}`)) return prefixPattern(prefix);
+    return undefined;
+  }
+  // `|` anchors the pattern at the start of the URL; leave that unconverted.
+  if (prefix.startsWith('|')) return undefined;
+  // A plain pattern matches anywhere after the host. When it starts with a
+  // separator it may follow the host directly; otherwise a separator first.
+  const after = /^[/?#^]/.test(prefix) ? '(?:[/?#].*)?' : '[/?#].*';
+  return `${hostPattern(domain)}${after}${globPattern(prefix.replace(/\^/g, '*'))}`;
 }
 
 function modifierStart(line: string): number {

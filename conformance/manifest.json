@@ -28,11 +28,11 @@
     ]
   },
   "counts": {
-    "vectors": 67,
+    "vectors": 70,
     "corpus": 46
   },
   "fileHashes": {
-    "vectors.jsonl": "64ddf8252fbaecdd8c67e37eed6b90f829ef2c1e360c3b54bffcff4cdc5ea07f",
+    "vectors.jsonl": "f8073fdcc4282ec4f66086c1e3d0f30645d4b05a1bd1b1977232a191dc430425",
     "clearurls-corpus.jsonl": "41519ef112c6c03158d5481229737081e155aa8d2929016e9ef1ea7e0b3fade2"
   }
 }
