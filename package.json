@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "ajv": "8.20.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@url-sanitize/adguard": "workspace:*",
     "@url-sanitize/brave": "workspace:*",
     "@url-sanitize/clearurls": "workspace:*",
