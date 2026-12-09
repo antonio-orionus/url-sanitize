@@ -20642,7 +20642,7 @@
       "source": "adguard",
       "provider": "adguard-keep-13",
       "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s1740541080\\.t\\.eloqua\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?app\\.econnect\\.utexas\\.edu(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?clk\\.texaslonghorns\\.com(?::[0-9]+)?(?:[/?#]|$)",
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s1740541080\\.t\\.eloqua\\.com(?::[0-9]+)?(?:[/?#].*)?/e/er\\?|^https?:\\/\\/([^/?#]+\\.)?app\\.econnect\\.utexas\\.edu(?::[0-9]+)?(?:[/?#].*)?/e/er\\?|^https?:\\/\\/([^/?#]+\\.)?clk\\.texaslonghorns\\.com(?::[0-9]+)?(?:[/?#].*)?/e/er\\?",
       "paramPattern": "elqCampaignId"
     },
     {
@@ -20650,7 +20650,7 @@
       "source": "adguard",
       "provider": "adguard-keep-14",
       "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s1740541080\\.t\\.eloqua\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?app\\.econnect\\.utexas\\.edu(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?clk\\.texaslonghorns\\.com(?::[0-9]+)?(?:[/?#]|$)",
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s1740541080\\.t\\.eloqua\\.com(?::[0-9]+)?(?:[/?#].*)?/e/er\\?|^https?:\\/\\/([^/?#]+\\.)?app\\.econnect\\.utexas\\.edu(?::[0-9]+)?(?:[/?#].*)?/e/er\\?|^https?:\\/\\/([^/?#]+\\.)?clk\\.texaslonghorns\\.com(?::[0-9]+)?(?:[/?#].*)?/e/er\\?",
       "paramPattern": "elqTrackId"
     },
     {
@@ -20658,7 +20658,7 @@
       "source": "adguard",
       "provider": "adguard-keep-15",
       "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s1740541080\\.t\\.eloqua\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?app\\.econnect\\.utexas\\.edu(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?clk\\.texaslonghorns\\.com(?::[0-9]+)?(?:[/?#]|$)",
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s1740541080\\.t\\.eloqua\\.com(?::[0-9]+)?(?:[/?#].*)?/e/er\\?|^https?:\\/\\/([^/?#]+\\.)?app\\.econnect\\.utexas\\.edu(?::[0-9]+)?(?:[/?#].*)?/e/er\\?|^https?:\\/\\/([^/?#]+\\.)?clk\\.texaslonghorns\\.com(?::[0-9]+)?(?:[/?#].*)?/e/er\\?",
       "paramPattern": "elq"
     },
     {
@@ -20666,7 +20666,7 @@
       "source": "adguard",
       "provider": "adguard-keep-16",
       "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s1740541080\\.t\\.eloqua\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?app\\.econnect\\.utexas\\.edu(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?clk\\.texaslonghorns\\.com(?::[0-9]+)?(?:[/?#]|$)",
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s1740541080\\.t\\.eloqua\\.com(?::[0-9]+)?(?:[/?#].*)?/e/er\\?|^https?:\\/\\/([^/?#]+\\.)?app\\.econnect\\.utexas\\.edu(?::[0-9]+)?(?:[/?#].*)?/e/er\\?|^https?:\\/\\/([^/?#]+\\.)?clk\\.texaslonghorns\\.com(?::[0-9]+)?(?:[/?#].*)?/e/er\\?",
       "paramPattern": "elqaid"
     },
     {
@@ -20674,7 +20674,7 @@
       "source": "adguard",
       "provider": "adguard-keep-17",
       "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s1740541080\\.t\\.eloqua\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?app\\.econnect\\.utexas\\.edu(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?clk\\.texaslonghorns\\.com(?::[0-9]+)?(?:[/?#]|$)",
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s1740541080\\.t\\.eloqua\\.com(?::[0-9]+)?(?:[/?#].*)?/e/er\\?|^https?:\\/\\/([^/?#]+\\.)?app\\.econnect\\.utexas\\.edu(?::[0-9]+)?(?:[/?#].*)?/e/er\\?|^https?:\\/\\/([^/?#]+\\.)?clk\\.texaslonghorns\\.com(?::[0-9]+)?(?:[/?#].*)?/e/er\\?",
       "paramPattern": "elqat"
     },
     {
@@ -20682,7 +20682,7 @@
       "source": "adguard",
       "provider": "adguard-keep-18",
       "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s1740541080\\.t\\.eloqua\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?app\\.econnect\\.utexas\\.edu(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?clk\\.texaslonghorns\\.com(?::[0-9]+)?(?:[/?#]|$)",
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s1740541080\\.t\\.eloqua\\.com(?::[0-9]+)?(?:[/?#].*)?/e/er\\?|^https?:\\/\\/([^/?#]+\\.)?app\\.econnect\\.utexas\\.edu(?::[0-9]+)?(?:[/?#].*)?/e/er\\?|^https?:\\/\\/([^/?#]+\\.)?clk\\.texaslonghorns\\.com(?::[0-9]+)?(?:[/?#].*)?/e/er\\?",
       "paramPattern": "elqak"
     },
     {
@@ -20690,21 +20690,13 @@
       "source": "adguard",
       "provider": "adguard-keep-19",
       "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?msn\\.com(?::[0-9]+)?(?:[/?#]|$)",
-      "paramPattern": "ocid"
-    },
-    {
-      "kind": "keep-param",
-      "source": "adguard",
-      "provider": "adguard-keep-20",
-      "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?iforms\\.americanexpress\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "cuid"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-21",
+      "provider": "adguard-keep-20",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?canadacompanyregistry\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_campaign"
@@ -20712,7 +20704,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-22",
+      "provider": "adguard-keep-21",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?usprobioticguide\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_campaign"
@@ -20720,7 +20712,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-23",
+      "provider": "adguard-keep-22",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?metabase\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_term"
@@ -20728,7 +20720,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-24",
+      "provider": "adguard-keep-23",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?adj\\.st(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "adj_t"
@@ -20736,7 +20728,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-25",
+      "provider": "adguard-keep-24",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?yandex\\.go\\.link(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "adj_t"
@@ -20744,7 +20736,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-26",
+      "provider": "adguard-keep-25",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?em\\.dynamicyield\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "cuid"
@@ -20752,7 +20744,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-27",
+      "provider": "adguard-keep-26",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?a8cv\\.amiami\\.jp(?::[0-9]+)?/click/",
       "paramPattern": "a8"
@@ -20760,30 +20752,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-28",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?awp\\.meituan\\.com(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "keep-param",
-      "source": "adguard",
-      "provider": "adguard-keep-29",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?meishi\\.meituan\\.com(?::[0-9]+)?(?:[/?#]|$)",
-      "paramPattern": "utm_medium"
-    },
-    {
-      "kind": "keep-param",
-      "source": "adguard",
-      "provider": "adguard-keep-30",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?meishi\\.meituan\\.com(?::[0-9]+)?(?:[/?#]|$)",
-      "paramPattern": "utm_medium"
-    },
-    {
-      "kind": "keep-param",
-      "source": "adguard",
-      "provider": "adguard-keep-31",
+      "provider": "adguard-keep-27",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?tix\\.axs\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "irclickid"
@@ -20791,7 +20760,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-32",
+      "provider": "adguard-keep-28",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?google\\.[^/?#:]*(?::[0-9]+)?/url\\?.*%26srsltid%3D",
       "paramPattern": "srsltid"
@@ -20799,22 +20768,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-33",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?m\\.maoyan\\.com(?::[0-9]+)?/api/mtrade/mmcs/cinema/v2/select/movie/cinemas\\.json"
-    },
-    {
-      "kind": "keep-param",
-      "source": "adguard",
-      "provider": "adguard-keep-34",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ozon\\.ru(?::[0-9]+)?/my/points",
-      "paramPattern": "__rr"
-    },
-    {
-      "kind": "keep-param",
-      "source": "adguard",
-      "provider": "adguard-keep-35",
+      "provider": "adguard-keep-29",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?rd\\.bizrate\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_campaign"
@@ -20822,7 +20776,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-36",
+      "provider": "adguard-keep-30",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?rd\\.bizrate\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_medium"
@@ -20830,7 +20784,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-37",
+      "provider": "adguard-keep-31",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?reddit\\.app\\.link(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_content"
@@ -20838,7 +20792,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-38",
+      "provider": "adguard-keep-32",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?video-shoper\\.ru(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_source"
@@ -20846,7 +20800,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-39",
+      "provider": "adguard-keep-33",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?glavnoe\\.life(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_campaign"
@@ -20854,7 +20808,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-40",
+      "provider": "adguard-keep-34",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?glavnoe\\.life(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_content"
@@ -20862,7 +20816,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-41",
+      "provider": "adguard-keep-35",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?glavnoe\\.life(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_medium"
@@ -20870,7 +20824,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-42",
+      "provider": "adguard-keep-36",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?glavnoe\\.life(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_referrer"
@@ -20878,7 +20832,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-43",
+      "provider": "adguard-keep-37",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?glavnoe\\.life(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_source"
@@ -20886,7 +20840,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-44",
+      "provider": "adguard-keep-38",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?glavnoe\\.life(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_term"
@@ -20894,7 +20848,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-45",
+      "provider": "adguard-keep-39",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?booklive\\.jp(?::[0-9]+)?/vcentry/landing\\?",
       "paramPattern": "vc_lpp"
@@ -20902,7 +20856,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-46",
+      "provider": "adguard-keep-40",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?google\\.[^/?#:]*(?::[0-9]+)?/maps.*",
       "paramPattern": "utm_campaign"
@@ -20910,7 +20864,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-47",
+      "provider": "adguard-keep-41",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?uploadnow\\.[^/?#:]*(?::[0-9]+)?/share",
       "paramPattern": "utm_source"
@@ -20918,7 +20872,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-48",
+      "provider": "adguard-keep-42",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?3dnews\\.ru(?::[0-9]+)?/.*\\?utm_source=.*",
       "paramPattern": "utm_source"
@@ -20926,7 +20880,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-49",
+      "provider": "adguard-keep-43",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?gaugau\\.futabanet\\.jp(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_content"
@@ -20934,7 +20888,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-50",
+      "provider": "adguard-keep-44",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?lifehacker\\.ru(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "erid"
@@ -20942,7 +20896,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-51",
+      "provider": "adguard-keep-45",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?transfernow\\.net(?::[0-9]+)?/.*/.*\\?utm_source=",
       "paramPattern": "utm_source"
@@ -20950,7 +20904,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-52",
+      "provider": "adguard-keep-46",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cleviationly\\.com(?::[0-9]+)?/adServe/aff\\?cmpid=.*mydealz.*&dlink=",
       "paramPattern": "cmpid"
@@ -20958,23 +20912,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-53",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?reuters\\.com(?::[0-9]+)?(?:[/?#]|$)",
-      "paramPattern": "slot"
-    },
-    {
-      "kind": "keep-param",
-      "source": "adguard",
-      "provider": "adguard-keep-54",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?reuters\\.com(?::[0-9]+)?(?:[/?#]|$)",
-      "paramPattern": "anId"
-    },
-    {
-      "kind": "keep-param",
-      "source": "adguard",
-      "provider": "adguard-keep-55",
+      "provider": "adguard-keep-47",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?mootoon\\.co\\.kr(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "cuid"
@@ -20982,7 +20920,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-56",
+      "provider": "adguard-keep-48",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?forbes\\.ru(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "erid"
@@ -20990,7 +20928,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-57",
+      "provider": "adguard-keep-49",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?greenbuildingadvisor\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "oly_enc_id"
@@ -20998,7 +20936,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-58",
+      "provider": "adguard-keep-50",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?login\\.aliexpress\\.[^/?#:]*(?::[0-9]+)?/sync_cookie_write\\.htm\\?.*&_ga=",
       "paramPattern": "_ga"
@@ -21006,7 +20944,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-59",
+      "provider": "adguard-keep-51",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?kommersant\\.ru(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "erid"
@@ -21014,7 +20952,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-60",
+      "provider": "adguard-keep-52",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?redirects\\.tradedoubler\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_content"
@@ -21022,7 +20960,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-61",
+      "provider": "adguard-keep-53",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?redirects\\.tradedoubler\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_campaign"
@@ -21030,7 +20968,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-62",
+      "provider": "adguard-keep-54",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?tradedoubler\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "tduid"
@@ -21038,7 +20976,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-63",
+      "provider": "adguard-keep-55",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?carrefourpl\\.snrpage\\.com(?::[0-9]+)?(?:[/?#]|$)",
       "paramPattern": "utm_source"
@@ -21046,7 +20984,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-64",
+      "provider": "adguard-keep-56",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?s\\.click\\.aliexpress\\.com(?::[0-9]+)?/deep_link\\.htm\\?aff_short_key=",
       "paramPattern": "aff_short_key"
@@ -21054,7 +20992,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-65",
+      "provider": "adguard-keep-57",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?transfernow\\.net(?::[0-9]+)?/.*/dltransfer",
       "paramPattern": "utm_source"
@@ -21062,14 +21000,14 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-66",
+      "provider": "adguard-keep-58",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?assetstore\\.unity\\.com(?::[0-9]+)?/packages/.*\\?aid=.*&utm_"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-67",
+      "provider": "adguard-keep-59",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?mmcref\\.pl(?::[0-9]+)?/\\?",
       "paramPattern": "utm_medium"
@@ -21077,7 +21015,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-68",
+      "provider": "adguard-keep-60",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?lanacion\\.com\\.ar(?::[0-9]+)?/.*module",
       "paramPattern": "utm_source"
@@ -21085,7 +21023,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-69",
+      "provider": "adguard-keep-61",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?t\\.send\\.vt\\.edu(?::[0-9]+)?/r/\\?id=",
       "paramPattern": "utm_source"
@@ -21093,7 +21031,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-70",
+      "provider": "adguard-keep-62",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?t\\.send\\.vt\\.edu(?::[0-9]+)?/r/\\?id=",
       "paramPattern": "utm_medium"
@@ -21101,7 +21039,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-71",
+      "provider": "adguard-keep-63",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?t\\.send\\.vt\\.edu(?::[0-9]+)?/r/\\?id=",
       "paramPattern": "utm_campaign"
@@ -21109,63 +21047,63 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-72",
+      "provider": "adguard-keep-64",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?lanacion\\.com\\.ar(?::[0-9]+)?/\\?utm_source=navigation"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-73",
+      "provider": "adguard-keep-65",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ad\\.doubleclick\\.net(?::[0-9]+)?/ddm/trackclk/.*https://www\\.thegoodguys\\.com\\.au/.*\\?utm_source=Partner"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-74",
+      "provider": "adguard-keep-66",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?chaynikam\\.info(?::[0-9]+)?(?:[/?#]|$)"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-75",
+      "provider": "adguard-keep-67",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?fakt\\.pl(?::[0-9]+)?/.*\\?utm_source="
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-76",
+      "provider": "adguard-keep-68",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?onet\\.pl(?::[0-9]+)?/\\?utm_source="
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-77",
+      "provider": "adguard-keep-69",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?empflix\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-78",
+      "provider": "adguard-keep-70",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cdn-fck\\.tnaflix\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-79",
+      "provider": "adguard-keep-71",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?xe\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-80",
+      "provider": "adguard-keep-72",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ofeminin\\.pl(?::[0-9]+)?/.*&srcc=ucs",
       "paramPattern": "utm_source"
@@ -21173,7 +21111,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-81",
+      "provider": "adguard-keep-73",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?auto-swiat\\.pl(?::[0-9]+)?/.*&srcc=ucs",
       "paramPattern": "utm_source"
@@ -21181,7 +21119,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-82",
+      "provider": "adguard-keep-74",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?komputerswiat\\.pl(?::[0-9]+)?/.*&srcc=ucs",
       "paramPattern": "utm_source"
@@ -21189,7 +21127,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-83",
+      "provider": "adguard-keep-75",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?noizz\\.pl(?::[0-9]+)?/.*&srcc=ucs",
       "paramPattern": "utm_source"
@@ -21197,7 +21135,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-84",
+      "provider": "adguard-keep-76",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?plejada\\.pl(?::[0-9]+)?/.*&srcc=ucs",
       "paramPattern": "utm_source"
@@ -21205,7 +21143,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-85",
+      "provider": "adguard-keep-77",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?medonet\\.pl(?::[0-9]+)?/.*&srcc=ucs",
       "paramPattern": "utm_source"
@@ -21213,7 +21151,7 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-86",
+      "provider": "adguard-keep-78",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?businessinsider\\.com\\.pl(?::[0-9]+)?/.*&srcc=ucs",
       "paramPattern": "utm_source"
@@ -21221,21 +21159,21 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-87",
+      "provider": "adguard-keep-79",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?onet\\.pl(?::[0-9]+)?/\\?utm_source="
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-88",
+      "provider": "adguard-keep-80",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?tix\\.axs\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-89",
+      "provider": "adguard-keep-81",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?sendgb\\.com(?::[0-9]+)?/.*/\\?utm_source=",
       "paramPattern": "utm_source"
@@ -21243,74 +21181,74 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-90",
+      "provider": "adguard-keep-82",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?mywot\\.com(?::[0-9]+)?/.*/confirmNewEmail/"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-91",
+      "provider": "adguard-keep-83",
       "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?app\\.plex\\.tv(?::[0-9]+)?(?:[/?#]|$)",
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?app\\.plex\\.tv(?::[0-9]+)?/auth-form/",
       "paramPattern": "utm_source"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-92",
+      "provider": "adguard-keep-84",
       "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?app\\.plex\\.tv(?::[0-9]+)?(?:[/?#]|$)",
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?app\\.plex\\.tv(?::[0-9]+)?/auth-form/",
       "paramPattern": "utm_content"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-93",
+      "provider": "adguard-keep-85",
       "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?app\\.plex\\.tv(?::[0-9]+)?(?:[/?#]|$)",
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?app\\.plex\\.tv(?::[0-9]+)?/auth-form/",
       "paramPattern": "utm_medium"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-94",
+      "provider": "adguard-keep-86",
       "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?watch\\.plex\\.tv(?::[0-9]+)?(?:[/?#]|$)",
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?watch\\.plex\\.tv(?::[0-9]+)?/api/v.*/users/.*\\?utm_source=",
       "paramPattern": "utm_source"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-95",
+      "provider": "adguard-keep-87",
       "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?clickhole\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?lifehacker\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?splinternews\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?avclub\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?deadspin\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?gizmodo\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?jalopnik\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?jezebel\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?kotaku\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?qz\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?theinventory\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?theonion\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?theroot\\.com(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?thetakeout\\.com(?::[0-9]+)?(?:[/?#]|$)"
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?clickhole\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?lifehacker\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?splinternews\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?avclub\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?deadspin\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?gizmodo\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?jalopnik\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?jezebel\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?kotaku\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?qz\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?theinventory\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?theonion\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?theroot\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*|^https?:\\/\\/([^/?#]+\\.)?thetakeout\\.com(?::[0-9]+)?(?:[/?#].*)?/embed/comments.*"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-96",
+      "provider": "adguard-keep-88",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?urldefense\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-97",
+      "provider": "adguard-keep-89",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cdn\\.privatehost\\.com(?::[0-9]+)?/videos.*/"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-98",
+      "provider": "adguard-keep-90",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?rightnowtech\\.com(?::[0-9]+)?/engagement/api/consumer/nvidia/.*/requestEngagement\\?pool="
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-99",
+      "provider": "adguard-keep-91",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?insurancexblog\\.blogspot\\.com(?::[0-9]+)?/\\?utm_source=",
       "paramPattern": "utm_source"
@@ -21318,28 +21256,28 @@
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-100",
+      "provider": "adguard-keep-92",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?gizmodo\\.com(?::[0-9]+)?/embed/comments/"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-101",
+      "provider": "adguard-keep-93",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?kotaku\\.com(?::[0-9]+)?/embed/comments"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-102",
+      "provider": "adguard-keep-94",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?fakt\\.pl(?::[0-9]+)?/.*&srcc=ucs"
     },
     {
       "kind": "keep-param",
       "source": "adguard",
-      "provider": "adguard-keep-103",
+      "provider": "adguard-keep-95",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?przegladsportowy\\.pl(?::[0-9]+)?/.*&srcc=ucs"
     }
