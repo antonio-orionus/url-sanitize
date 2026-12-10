@@ -1,11 +1,11 @@
 {
-  "version": "962fbbeb1911",
-  "generatedAt": "2026-12-09T18:00:02.111Z",
+  "version": "9942a5511cb1",
+  "generatedAt": "2026-12-10T19:50:55.482Z",
   "sources": [
     {
       "name": "adguard",
-      "version": "962fbbeb1911",
-      "hash": "962fbbeb1911b0bc6ae059519616d5425d8758a77d77a54a7a5680ef36f7e0e7",
+      "version": "9942a5511cb1",
+      "hash": "9942a5511cb1d0177cedfbf4bcb0c4ed0b2a42a71d09f621a3201b22233005cc",
       "license": "GPL-3.0-only",
       "upstream": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_17_TrackParam/filter.txt"
     }
@@ -2326,6 +2326,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-328",
+      "paramPattern": "referral_content",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?homes\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-329",
       "paramPattern": "subch",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?flugladen\\.de/checkout/metalanding(?::[0-9]+)?(?:[/?#]|$)"
@@ -2333,7 +2341,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-329",
+      "provider": "adguard-330",
       "paramPattern": "flow",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?flugladen\\.de/checkout/metalanding(?::[0-9]+)?(?:[/?#]|$)"
@@ -2341,7 +2349,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-330",
+      "provider": "adguard-331",
       "paramPattern": "upsell",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?flugladen\\.de/checkout/metalanding(?::[0-9]+)?(?:[/?#]|$)"
@@ -2349,7 +2357,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-331",
+      "provider": "adguard-332",
       "paramPattern": "ecmp",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?flugladen\\.de/checkout/metalanding(?::[0-9]+)?(?:[/?#]|$)"
@@ -2357,7 +2365,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-332",
+      "provider": "adguard-333",
       "paramPattern": "cmp",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?flugladen\\.de/checkout/metalanding(?::[0-9]+)?(?:[/?#]|$)"
@@ -2365,7 +2373,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-333",
+      "provider": "adguard-334",
       "paramPattern": "af",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?flugladen\\.de/checkout/metalanding(?::[0-9]+)?(?:[/?#]|$)"
@@ -2373,7 +2381,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-334",
+      "provider": "adguard-335",
       "paramPattern": "ci",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?flugladen\\.de/checkout/metalanding(?::[0-9]+)?(?:[/?#]|$)"
@@ -2381,7 +2389,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-335",
+      "provider": "adguard-336",
       "paramPattern": "from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?speedtest\\.ru(?::[0-9]+)?(?:[/?#]|$)"
@@ -2389,7 +2397,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-336",
+      "provider": "adguard-337",
       "paramPattern": "share_code",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?zhihu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2397,7 +2405,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-337",
+      "provider": "adguard-338",
       "paramPattern": "utm_psn",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?zhihu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2405,7 +2413,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-338",
+      "provider": "adguard-339",
       "paramPattern": "source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?check24\\.de/suche/\\?q(?::[0-9]+)?(?:[/?#]|$)"
@@ -2413,7 +2421,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-339",
+      "provider": "adguard-340",
       "paramPattern": "webPushId",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?euronews\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2421,7 +2429,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-340",
+      "provider": "adguard-341",
       "paramPattern": "s_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?trck\\.norisbank\\.de/click\\.php(?::[0-9]+)?(?:[/?#]|$)"
@@ -2429,7 +2437,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-341",
+      "provider": "adguard-342",
       "paramPattern": "kidc",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?trck\\.norisbank\\.de/click\\.php(?::[0-9]+)?(?:[/?#]|$)"
@@ -2437,7 +2445,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-342",
+      "provider": "adguard-343",
       "paramPattern": "kid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?trck\\.norisbank\\.de/click\\.php(?::[0-9]+)?(?:[/?#]|$)"
@@ -2445,7 +2453,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-343",
+      "provider": "adguard-344",
       "paramPattern": "referer",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?dkb\\.de(?::[0-9]+)?(?:[/?#]|$)"
@@ -2453,7 +2461,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-344",
+      "provider": "adguard-345",
       "paramPattern": "partnerId",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?aktionen\\.consorsbank\\.de(?::[0-9]+)?(?:[/?#]|$)"
@@ -2461,7 +2469,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-345",
+      "provider": "adguard-346",
       "paramPattern": "aid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?aktionen\\.consorsbank\\.de(?::[0-9]+)?(?:[/?#]|$)"
@@ -2469,16 +2477,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-346",
-      "paramPattern": "cid",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?aktionen\\.consorsbank\\.de(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-347",
-      "paramPattern": "trid",
+      "paramPattern": "cid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?aktionen\\.consorsbank\\.de(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -2486,6 +2486,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-348",
+      "paramPattern": "trid",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?aktionen\\.consorsbank\\.de(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-349",
       "paramPattern": "tag",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?1xlite-12669\\.pro(?::[0-9]+)?(?:[/?#]|$)"
@@ -2493,7 +2501,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-349",
+      "provider": "adguard-350",
       "paramPattern": "pb",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?1xlite-12669\\.pro(?::[0-9]+)?(?:[/?#]|$)"
@@ -2501,7 +2509,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-350",
+      "provider": "adguard-351",
       "paramPattern": "click_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?1xlite-12669\\.pro(?::[0-9]+)?(?:[/?#]|$)"
@@ -2509,7 +2517,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-351",
+      "provider": "adguard-352",
       "paramPattern": "r",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?1xlite-12669\\.pro(?::[0-9]+)?(?:[/?#]|$)"
@@ -2517,16 +2525,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-352",
-      "paramPattern": "source",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?auto\\.de(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-353",
-      "paramPattern": "medium",
+      "paramPattern": "source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?auto\\.de(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -2534,7 +2534,7 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-354",
-      "paramPattern": "campaign",
+      "paramPattern": "medium",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?auto\\.de(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -2542,7 +2542,7 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-355",
-      "paramPattern": "adgroupid",
+      "paramPattern": "campaign",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?auto\\.de(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -2550,6 +2550,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-356",
+      "paramPattern": "adgroupid",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?auto\\.de(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-357",
       "paramPattern": "a",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?x\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2557,7 +2565,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-357",
+      "provider": "adguard-358",
       "paramPattern": "s",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?x\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2565,7 +2573,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-358",
+      "provider": "adguard-359",
       "paramPattern": "source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?wayground\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2573,7 +2581,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-359",
+      "provider": "adguard-360",
       "paramPattern": "at_brand",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bfmtv\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2581,7 +2589,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-360",
+      "provider": "adguard-361",
       "paramPattern": "at_compte",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bfmtv\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2589,7 +2597,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-361",
+      "provider": "adguard-362",
       "paramPattern": "at_plateforme",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bfmtv\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2597,7 +2605,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-362",
+      "provider": "adguard-363",
       "paramPattern": "mrfcid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?elcomercio\\.es(?::[0-9]+)?(?:[/?#]|$)"
@@ -2605,7 +2613,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-363",
+      "provider": "adguard-364",
       "paramPattern": "_from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?sp\\.mbga\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2613,7 +2621,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-364",
+      "provider": "adguard-365",
       "paramPattern": "_fr",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?sp\\.mbga\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2621,7 +2629,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-365",
+      "provider": "adguard-366",
       "paramPattern": "frtype",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?search\\.yahoo\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2629,7 +2637,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-366",
+      "provider": "adguard-367",
       "paramPattern": "and_yjweb",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bangumi\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -2637,7 +2645,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-367",
+      "provider": "adguard-368",
       "paramPattern": "_ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?yahoo-mbga\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2645,7 +2653,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-368",
+      "provider": "adguard-369",
       "paramPattern": "utm_y_smt_top",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?retty\\.me(?::[0-9]+)?(?:[/?#]|$)"
@@ -2653,7 +2661,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-369",
+      "provider": "adguard-370",
       "paramPattern": "affwin",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?boots\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2661,16 +2669,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-370",
-      "paramPattern": "sv1",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?boots\\.com(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-371",
-      "paramPattern": "sv_campaign_id",
+      "paramPattern": "sv1",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?boots\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -2678,6 +2678,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-372",
+      "paramPattern": "sv_campaign_id",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?boots\\.com(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-373",
       "paramPattern": "utm_y_top",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?my-best\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2685,7 +2693,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-373",
+      "provider": "adguard-374",
       "paramPattern": "utm_y_pc_top",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?retty\\.me(?::[0-9]+)?(?:[/?#]|$)"
@@ -2693,7 +2701,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-374",
+      "provider": "adguard-375",
       "paramPattern": "pc_yjweb",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bangumi\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -2701,7 +2709,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-375",
+      "provider": "adguard-376",
       "paramPattern": "ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?store\\.line\\.me(?::[0-9]+)?(?:[/?#]|$)"
@@ -2709,7 +2717,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-376",
+      "provider": "adguard-377",
       "paramPattern": "ys",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?paypay-bank\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2717,7 +2725,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-377",
+      "provider": "adguard-378",
       "paramPattern": "adid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?my\\.softbank\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2725,7 +2733,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-378",
+      "provider": "adguard-379",
       "paramPattern": "ikCo",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ikyu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2733,7 +2741,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-379",
+      "provider": "adguard-380",
       "paramPattern": "sc_e",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ikyu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2741,7 +2749,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-380",
+      "provider": "adguard-381",
       "paramPattern": "bk",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?lohaco\\.yahoo\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2749,7 +2757,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-381",
+      "provider": "adguard-382",
       "paramPattern": "entry_channel",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ymobile-store\\.yahoo\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2757,7 +2765,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-382",
+      "provider": "adguard-383",
       "paramPattern": "argument",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?smartphone\\.yahoo\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2765,16 +2773,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-383",
-      "paramPattern": "from",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?smartphone\\.yahoo\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-384",
-      "paramPattern": "dmai",
+      "paramPattern": "from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?smartphone\\.yahoo\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -2782,6 +2782,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-385",
+      "paramPattern": "dmai",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?smartphone\\.yahoo\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-386",
       "paramPattern": "sc_i",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?askul\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2789,7 +2797,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-386",
+      "provider": "adguard-387",
       "paramPattern": "int_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?askul\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2797,7 +2805,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-387",
+      "provider": "adguard-388",
       "paramPattern": "ns_mchannel",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?dailymail\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2805,7 +2813,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-388",
+      "provider": "adguard-389",
       "paramPattern": "ns_campaign",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?dailymail\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2813,7 +2821,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-389",
+      "provider": "adguard-390",
       "paramPattern": "ito",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?dailymail\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2821,7 +2829,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-390",
+      "provider": "adguard-391",
       "paramPattern": "ic_source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?instacart\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2829,7 +2837,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-391",
+      "provider": "adguard-392",
       "paramPattern": "ic_campaignid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?instacart\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2837,7 +2845,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-392",
+      "provider": "adguard-393",
       "paramPattern": "cx_position",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?afpbb\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2845,7 +2853,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-393",
+      "provider": "adguard-394",
       "paramPattern": "cx_part",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?afpbb\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2853,7 +2861,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-394",
+      "provider": "adguard-395",
       "paramPattern": "cx_from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?afpbb\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2861,7 +2869,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-395",
+      "provider": "adguard-396",
       "paramPattern": "cx_rss",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?afpbb\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2869,7 +2877,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-396",
+      "provider": "adguard-397",
       "paramPattern": "cx_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?afpbb\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2877,16 +2885,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-397",
-      "paramPattern": "source",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cybernews\\.com(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-398",
-      "paramPattern": "medium",
+      "paramPattern": "source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cybernews\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -2894,7 +2894,7 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-399",
-      "paramPattern": "campaign",
+      "paramPattern": "medium",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cybernews\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -2902,6 +2902,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-400",
+      "paramPattern": "campaign",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cybernews\\.com(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-401",
       "paramPattern": "via",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?matrix\\.to(?::[0-9]+)?(?:[/?#]|$)"
@@ -2909,7 +2917,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-401",
+      "provider": "adguard-402",
       "paramPattern": "utm_fenix_story_source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?esquire\\.de(?::[0-9]+)?(?:[/?#]|$)"
@@ -2917,16 +2925,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-402",
-      "paramPattern": "from",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?hotosena\\.com(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-403",
-      "paramPattern": "landing",
+      "paramPattern": "from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?hotosena\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -2934,6 +2934,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-404",
+      "paramPattern": "landing",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?hotosena\\.com(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-405",
       "paramPattern": "source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cnn\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2941,7 +2949,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-405",
+      "provider": "adguard-406",
       "paramPattern": "yahoo",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?baseballking\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2949,7 +2957,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-406",
+      "provider": "adguard-407",
       "paramPattern": "yahoo",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?volleyballking\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2957,7 +2965,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-407",
+      "provider": "adguard-408",
       "paramPattern": "yahoo",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?okinawatimes\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -2965,7 +2973,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-408",
+      "provider": "adguard-409",
       "paramPattern": "amp;utm_medium",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bloomberg\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2973,7 +2981,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-409",
+      "provider": "adguard-410",
       "paramPattern": "amp;utm_campaign",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bloomberg\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2981,7 +2989,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-410",
+      "provider": "adguard-411",
       "paramPattern": "e",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?basketball-zine\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -2989,7 +2997,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-411",
+      "provider": "adguard-412",
       "paramPattern": "g_st",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?maps\\.app\\.goo\\.gl(?::[0-9]+)?(?:[/?#]|$)"
@@ -2997,7 +3005,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-412",
+      "provider": "adguard-413",
       "paramPattern": "yh",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?oita-press\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3005,7 +3013,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-413",
+      "provider": "adguard-414",
       "paramPattern": "cid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?eiga\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3013,7 +3021,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-414",
+      "provider": "adguard-415",
       "paramPattern": "src",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?yahoo\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3021,7 +3029,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-415",
+      "provider": "adguard-416",
       "paramPattern": "f",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?fukuishimbun\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3029,16 +3037,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-416",
-      "paramPattern": "ref",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?natalie\\.mu(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-417",
-      "paramPattern": "place",
+      "paramPattern": "ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?natalie\\.mu(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -3046,6 +3046,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-418",
+      "paramPattern": "place",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?natalie\\.mu(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-419",
       "paramPattern": "source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?shimotsuke\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3053,7 +3061,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-419",
+      "provider": "adguard-420",
       "paramPattern": "ext_m",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?mainichikirei\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3061,7 +3069,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-420",
+      "provider": "adguard-421",
       "paramPattern": "cx_referrertype",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?president\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3069,7 +3077,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-421",
+      "provider": "adguard-422",
       "paramPattern": "yhref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?president\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3077,7 +3085,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-422",
+      "provider": "adguard-423",
       "paramPattern": "rpc",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?jp\\.reuters\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3085,7 +3093,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-423",
+      "provider": "adguard-424",
       "paramPattern": "utm_hp_ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?huffingtonpost\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3093,7 +3101,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-424",
+      "provider": "adguard-425",
       "paramPattern": "ex_position",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?newsdig\\.tbs\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3101,7 +3109,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-425",
+      "provider": "adguard-426",
       "paramPattern": "ex_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?newsdig\\.tbs\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3109,7 +3117,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-426",
+      "provider": "adguard-427",
       "paramPattern": "from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?jprime\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3117,7 +3125,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-427",
+      "provider": "adguard-428",
       "paramPattern": "refcode",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ck12\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -3125,7 +3133,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-428",
+      "provider": "adguard-429",
       "paramPattern": "referrer",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ck12\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -3133,7 +3141,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-429",
+      "provider": "adguard-430",
       "paramPattern": "_eid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ck12\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -3141,7 +3149,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-430",
+      "provider": "adguard-431",
       "paramPattern": "_mid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ck12\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -3149,7 +3157,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-431",
+      "provider": "adguard-432",
       "paramPattern": "invoker",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?newspicks\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3157,7 +3165,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-432",
+      "provider": "adguard-433",
       "paramPattern": "ro",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?khb-tv\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?kab\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?kfb\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?maidonanews\\.jp(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?ncctv\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?yorozoonews\\.jp(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?news\\.ksb\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3165,7 +3173,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-433",
+      "provider": "adguard-434",
       "paramPattern": "ri",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?khb-tv\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?kab\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?kfb\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?maidonanews\\.jp(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?ncctv\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?yorozoonews\\.jp(?::[0-9]+)?(?:[/?#]|$)|^https?:\\/\\/([^/?#]+\\.)?news\\.ksb\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3173,16 +3181,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-434",
-      "paramPattern": "source",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?spotfund\\.com(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-435",
-      "paramPattern": "share_location",
+      "paramPattern": "source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?spotfund\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -3190,7 +3190,7 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-436",
-      "paramPattern": "SFID",
+      "paramPattern": "share_location",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?spotfund\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -3198,6 +3198,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-437",
+      "paramPattern": "SFID",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?spotfund\\.com(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-438",
       "paramPattern": "abid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?canadapost-postescanada\\.ca(?::[0-9]+)?(?:[/?#]|$)"
@@ -3205,7 +3213,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-438",
+      "provider": "adguard-439",
       "paramPattern": "bid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?canadapost-postescanada\\.ca(?::[0-9]+)?(?:[/?#]|$)"
@@ -3213,7 +3221,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-439",
+      "provider": "adguard-440",
       "paramPattern": "rid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?canadapost-postescanada\\.ca(?::[0-9]+)?(?:[/?#]|$)"
@@ -3221,7 +3229,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-440",
+      "provider": "adguard-441",
       "paramPattern": "cid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?minkara\\.carview\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3229,7 +3237,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-441",
+      "provider": "adguard-442",
       "paramPattern": "external_type",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?note\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3237,7 +3245,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-442",
+      "provider": "adguard-443",
       "paramPattern": "external_position",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?note\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3245,7 +3253,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-443",
+      "provider": "adguard-444",
       "paramPattern": "rt",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?note\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3253,7 +3261,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-444",
+      "provider": "adguard-445",
       "paramPattern": "aff",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?myfans\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3261,7 +3269,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-445",
+      "provider": "adguard-446",
       "paramPattern": "oai",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?asahi\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3269,16 +3277,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-446",
-      "paramPattern": "from",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?yomiuri\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-447",
-      "paramPattern": "ref",
+      "paramPattern": "from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?yomiuri\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -3286,6 +3286,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-448",
+      "paramPattern": "ref",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?yomiuri\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-449",
       "paramPattern": "nid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?sponichi\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3293,7 +3301,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-449",
+      "provider": "adguard-450",
       "paramPattern": "ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?sponichi\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3301,7 +3309,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-450",
+      "provider": "adguard-451",
       "paramPattern": "invite",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?medal\\.tv(?::[0-9]+)?(?:[/?#]|$)"
@@ -3309,7 +3317,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-451",
+      "provider": "adguard-452",
       "paramPattern": "e9s",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?rumble\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3317,7 +3325,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-452",
+      "provider": "adguard-453",
       "paramPattern": "sci",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?rumble\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3325,16 +3333,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-453",
-      "paramPattern": "ui_campaign",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bookbang\\.jp(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-454",
-      "paramPattern": "ui_medium",
+      "paramPattern": "ui_campaign",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bookbang\\.jp(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -3342,7 +3342,7 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-455",
-      "paramPattern": "ui_source",
+      "paramPattern": "ui_medium",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bookbang\\.jp(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -3350,6 +3350,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-456",
+      "paramPattern": "ui_source",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bookbang\\.jp(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-457",
       "paramPattern": "source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?vivareal\\.com\\.br(?::[0-9]+)?(?:[/?#]|$)"
@@ -3357,7 +3365,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-457",
+      "provider": "adguard-458",
       "paramPattern": "abm",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?video\\.unext\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3365,7 +3373,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-458",
+      "provider": "adguard-459",
       "paramPattern": "adid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?video\\.unext\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3373,7 +3381,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-459",
+      "provider": "adguard-460",
       "paramPattern": "cid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?video\\.unext\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3381,7 +3389,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-460",
+      "provider": "adguard-461",
       "paramPattern": "placement",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?smartnews\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3389,7 +3397,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-461",
+      "provider": "adguard-462",
       "paramPattern": "share_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?smartnews\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3397,7 +3405,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-462",
+      "provider": "adguard-463",
       "paramPattern": "ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?resourify\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3405,7 +3413,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-463",
+      "provider": "adguard-464",
       "paramPattern": "input",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?yna\\.co\\.kr(?::[0-9]+)?(?:[/?#]|$)"
@@ -3413,7 +3421,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-464",
+      "provider": "adguard-465",
       "paramPattern": "ytag",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?compshare\\.cn(?::[0-9]+)?(?:[/?#]|$)"
@@ -3421,7 +3429,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-465",
+      "provider": "adguard-466",
       "paramPattern": "in",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bg-mania\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3429,7 +3437,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-466",
+      "provider": "adguard-467",
       "paramPattern": "ui_campaign",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?dailyshincho\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3437,7 +3445,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-467",
+      "provider": "adguard-468",
       "paramPattern": "ui_medium",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?dailyshincho\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3445,7 +3453,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-468",
+      "provider": "adguard-469",
       "paramPattern": "ui_source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?dailyshincho\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3453,7 +3461,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-469",
+      "provider": "adguard-470",
       "paramPattern": "__ysp",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?detail\\.chiebukuro\\.yahoo\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3461,7 +3469,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-470",
+      "provider": "adguard-471",
       "paramPattern": "fr",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?detail\\.chiebukuro\\.yahoo\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3469,7 +3477,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-471",
+      "provider": "adguard-472",
       "paramPattern": "am_ko",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?deview\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3477,7 +3485,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-472",
+      "provider": "adguard-473",
       "paramPattern": "anc",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?deview\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3485,7 +3493,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-473",
+      "provider": "adguard-474",
       "paramPattern": "media",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?weathernews\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3493,7 +3501,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-474",
+      "provider": "adguard-475",
       "paramPattern": "media",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?nna\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3501,7 +3509,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-475",
+      "provider": "adguard-476",
       "paramPattern": "ext_m",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?mantan-web\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3509,16 +3517,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-476",
-      "paramPattern": "ref",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?datafa\\.st(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-477",
-      "paramPattern": "via",
+      "paramPattern": "ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?datafa\\.st(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -3526,6 +3526,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-478",
+      "paramPattern": "via",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?datafa\\.st(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-479",
       "paramPattern": "in",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?j-cast\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3533,7 +3541,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-479",
+      "provider": "adguard-480",
       "paramPattern": "inb",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?mainichi\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3541,7 +3549,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-480",
+      "provider": "adguard-481",
       "paramPattern": "cp_smn_source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?adesampa\\.com\\.br(?::[0-9]+)?(?:[/?#]|$)"
@@ -3549,7 +3557,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-481",
+      "provider": "adguard-482",
       "paramPattern": "cp_smn_content",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?adesampa\\.com\\.br(?::[0-9]+)?(?:[/?#]|$)"
@@ -3557,7 +3565,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-482",
+      "provider": "adguard-483",
       "paramPattern": "cp_smn_term",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?adesampa\\.com\\.br(?::[0-9]+)?(?:[/?#]|$)"
@@ -3565,7 +3573,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-483",
+      "provider": "adguard-484",
       "paramPattern": "suid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?adesampa\\.com\\.br(?::[0-9]+)?(?:[/?#]|$)"
@@ -3573,7 +3581,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-484",
+      "provider": "adguard-485",
       "paramPattern": "actor_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bandsintown\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3581,7 +3589,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-485",
+      "provider": "adguard-486",
       "paramPattern": "affil_code",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bandsintown\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3589,7 +3597,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-486",
+      "provider": "adguard-487",
       "paramPattern": "app_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bandsintown\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3597,7 +3605,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-487",
+      "provider": "adguard-488",
       "paramPattern": "came_from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bandsintown\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3605,7 +3613,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-488",
+      "provider": "adguard-489",
       "paramPattern": "signature",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bandsintown\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3613,7 +3621,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-489",
+      "provider": "adguard-490",
       "paramPattern": "spn",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bandsintown\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3621,7 +3629,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-490",
+      "provider": "adguard-491",
       "paramPattern": "start_date_time",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bandsintown\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3629,7 +3637,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-491",
+      "provider": "adguard-492",
       "paramPattern": "linkId",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?peepshow\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3637,7 +3645,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-492",
+      "provider": "adguard-493",
       "paramPattern": "sourceId",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?peepshow\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3645,7 +3653,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-493",
+      "provider": "adguard-494",
       "paramPattern": "tenantId",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?peepshow\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3653,7 +3661,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-494",
+      "provider": "adguard-495",
       "paramPattern": "affS1",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?peepshow\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3661,7 +3669,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-495",
+      "provider": "adguard-496",
       "paramPattern": "affS4",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?peepshow\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3669,7 +3677,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-496",
+      "provider": "adguard-497",
       "paramPattern": "via",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?raycast\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3677,7 +3685,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-497",
+      "provider": "adguard-498",
       "paramPattern": "kaynak",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?erkekadam\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -3685,7 +3693,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-498",
+      "provider": "adguard-499",
       "paramPattern": "ref_",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?supply\\.amazon\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3693,7 +3701,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-499",
+      "provider": "adguard-500",
       "paramPattern": "ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?rephrasy\\.ai(?::[0-9]+)?(?:[/?#]|$)"
@@ -3701,7 +3709,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-500",
+      "provider": "adguard-501",
       "paramPattern": "adplacementid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?fairstone\\.ca(?::[0-9]+)?(?:[/?#]|$)"
@@ -3709,7 +3717,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-501",
+      "provider": "adguard-502",
       "paramPattern": "jumpsource",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?loan\\.fairstone\\.ca(?::[0-9]+)?(?:[/?#]|$)"
@@ -3717,7 +3725,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-502",
+      "provider": "adguard-503",
       "paramPattern": "priority",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?loan\\.fairstone\\.ca(?::[0-9]+)?(?:[/?#]|$)"
@@ -3725,7 +3733,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-503",
+      "provider": "adguard-504",
       "paramPattern": "wpset",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?steuer\\.check24\\.de(?::[0-9]+)?(?:[/?#]|$)"
@@ -3733,7 +3741,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-504",
+      "provider": "adguard-505",
       "paramPattern": "tc",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?steuer\\.check24\\.de(?::[0-9]+)?(?:[/?#]|$)"
@@ -3741,7 +3749,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-505",
+      "provider": "adguard-506",
       "paramPattern": "page_from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?movieboxonline\\.net(?::[0-9]+)?(?:[/?#]|$)"
@@ -3749,7 +3757,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-506",
+      "provider": "adguard-507",
       "paramPattern": "type",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?movieboxonline\\.net(?::[0-9]+)?(?:[/?#]|$)"
@@ -3757,7 +3765,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-507",
+      "provider": "adguard-508",
       "paramPattern": "id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?movieboxonline\\.net(?::[0-9]+)?(?:[/?#]|$)"
@@ -3765,7 +3773,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-508",
+      "provider": "adguard-509",
       "paramPattern": "rf",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?number\\.bunshun\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3773,7 +3781,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-509",
+      "provider": "adguard-510",
       "paramPattern": "lsadname2",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ladysavings\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3781,7 +3789,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-510",
+      "provider": "adguard-511",
       "paramPattern": "lsed",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ladysavings\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3789,7 +3797,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-511",
+      "provider": "adguard-512",
       "paramPattern": "from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?claude\\.ai(?::[0-9]+)?(?:[/?#]|$)"
@@ -3797,7 +3805,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-512",
+      "provider": "adguard-513",
       "paramPattern": "psid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?livesex\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3805,7 +3813,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-513",
+      "provider": "adguard-514",
       "paramPattern": "dpid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?livesex\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3813,7 +3821,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-514",
+      "provider": "adguard-515",
       "paramPattern": "ms_rnd",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?livesex\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3821,7 +3829,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-515",
+      "provider": "adguard-516",
       "paramPattern": "pstool",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?livesex\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3829,7 +3837,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-516",
+      "provider": "adguard-517",
       "paramPattern": "psprogram",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?livesex\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3837,7 +3845,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-517",
+      "provider": "adguard-518",
       "paramPattern": "jumpReferrer",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?livesex\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3845,7 +3853,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-518",
+      "provider": "adguard-519",
       "paramPattern": "mr",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?livesex\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3853,7 +3861,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-519",
+      "provider": "adguard-520",
       "paramPattern": "meta_redirectid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?onetwotrip\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3861,7 +3869,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-520",
+      "provider": "adguard-521",
       "paramPattern": "srcmarker2",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?onetwotrip\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3869,7 +3877,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-521",
+      "provider": "adguard-522",
       "paramPattern": "src",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ups\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3877,7 +3885,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-522",
+      "provider": "adguard-523",
       "paramPattern": "mr_download_reason",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cdn\\.modrinth\\.com/data/(?::[0-9]+)?(?:[/?#]|$)"
@@ -3885,7 +3893,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-523",
+      "provider": "adguard-524",
       "paramPattern": "mr_game_version",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cdn\\.modrinth\\.com/data/(?::[0-9]+)?(?:[/?#]|$)"
@@ -3893,7 +3901,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-524",
+      "provider": "adguard-525",
       "paramPattern": "mr_loader",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cdn\\.modrinth\\.com/data/(?::[0-9]+)?(?:[/?#]|$)"
@@ -3901,7 +3909,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-525",
+      "provider": "adguard-526",
       "paramPattern": "version",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?tally\\.so(?::[0-9]+)?(?:[/?#]|$)"
@@ -3909,7 +3917,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-526",
+      "provider": "adguard-527",
       "paramPattern": "device",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?tally\\.so(?::[0-9]+)?(?:[/?#]|$)"
@@ -3917,16 +3925,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-527",
-      "paramPattern": "source",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?owlclick\\.com(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-528",
-      "paramPattern": "campaign_id",
+      "paramPattern": "source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?owlclick\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -3934,6 +3934,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-529",
+      "paramPattern": "campaign_id",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?owlclick\\.com(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-530",
       "paramPattern": "email_source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?github\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3941,7 +3949,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-530",
+      "provider": "adguard-531",
       "paramPattern": "email_token",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?github\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3949,7 +3957,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-531",
+      "provider": "adguard-532",
       "paramPattern": "tkSid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?pages\\.tmall\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3957,7 +3965,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-532",
+      "provider": "adguard-533",
       "paramPattern": "xMktId",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?pages\\.tmall\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3965,7 +3973,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-533",
+      "provider": "adguard-534",
       "paramPattern": "ea_med",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?theepochtimes\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3973,7 +3981,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-534",
+      "provider": "adguard-535",
       "paramPattern": "ea_src",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?theepochtimes\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -3981,7 +3989,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-535",
+      "provider": "adguard-536",
       "paramPattern": "anc",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?oricon\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3989,7 +3997,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-536",
+      "provider": "adguard-537",
       "paramPattern": "ref_cd",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?oricon\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -3997,7 +4005,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-537",
+      "provider": "adguard-538",
       "paramPattern": "clid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?adguard-dns\\.io(?::[0-9]+)?(?:[/?#]|$)"
@@ -4005,7 +4013,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-538",
+      "provider": "adguard-539",
       "paramPattern": "_caid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?chexy\\.co(?::[0-9]+)?(?:[/?#]|$)"
@@ -4013,7 +4021,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-539",
+      "provider": "adguard-540",
       "paramPattern": "_cvid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?chexy\\.co(?::[0-9]+)?(?:[/?#]|$)"
@@ -4021,16 +4029,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-540",
-      "paramPattern": "src",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bestbuy\\.com(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-541",
-      "paramPattern": "vehicle",
+      "paramPattern": "src",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bestbuy\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -4038,6 +4038,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-542",
+      "paramPattern": "vehicle",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bestbuy\\.com(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-543",
       "paramPattern": "sharedid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bestbuycreators\\.7tiv\\.net(?::[0-9]+)?(?:[/?#]|$)"
@@ -4045,7 +4053,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-543",
+      "provider": "adguard-544",
       "paramPattern": "adcampaignid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bestbuycreators\\.7tiv\\.net(?::[0-9]+)?(?:[/?#]|$)"
@@ -4053,7 +4061,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-544",
+      "provider": "adguard-545",
       "paramPattern": "svlink",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bestbuycreators\\.7tiv\\.net(?::[0-9]+)?(?:[/?#]|$)"
@@ -4061,7 +4069,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-545",
+      "provider": "adguard-546",
       "paramPattern": "subId1",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bestbuycreators\\.7tiv\\.net(?::[0-9]+)?(?:[/?#]|$)"
@@ -4069,7 +4077,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-546",
+      "provider": "adguard-547",
       "paramPattern": "subId2",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bestbuycreators\\.7tiv\\.net(?::[0-9]+)?(?:[/?#]|$)"
@@ -4077,7 +4085,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-547",
+      "provider": "adguard-548",
       "paramPattern": "subId3",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bestbuycreators\\.7tiv\\.net(?::[0-9]+)?(?:[/?#]|$)"
@@ -4085,7 +4093,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-548",
+      "provider": "adguard-549",
       "paramPattern": "subid1",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bestbuy\\.7tiv\\.net(?::[0-9]+)?(?:[/?#]|$)"
@@ -4093,7 +4101,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-549",
+      "provider": "adguard-550",
       "paramPattern": "subid2",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bestbuy\\.7tiv\\.net(?::[0-9]+)?(?:[/?#]|$)"
@@ -4101,7 +4109,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-550",
+      "provider": "adguard-551",
       "paramPattern": "subid3",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bestbuy\\.7tiv\\.net(?::[0-9]+)?(?:[/?#]|$)"
@@ -4109,16 +4117,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-551",
-      "paramPattern": "id",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?www\\.bestbuy\\.com(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-552",
-      "paramPattern": "mpid",
+      "paramPattern": "id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?www\\.bestbuy\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -4126,7 +4126,7 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-553",
-      "paramPattern": "acampid",
+      "paramPattern": "mpid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?www\\.bestbuy\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -4134,6 +4134,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-554",
+      "paramPattern": "acampid",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?www\\.bestbuy\\.com(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-555",
       "paramPattern": "artlist_aid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?artlist\\.io(?::[0-9]+)?(?:[/?#]|$)"
@@ -4141,7 +4149,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-555",
+      "provider": "adguard-556",
       "paramPattern": "AFFID",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?newegg\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4149,7 +4157,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-556",
+      "provider": "adguard-557",
       "paramPattern": "AFFNAME",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?newegg\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4157,7 +4165,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-557",
+      "provider": "adguard-558",
       "paramPattern": "ACRID",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?newegg\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4165,7 +4173,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-558",
+      "provider": "adguard-559",
       "paramPattern": "ASUBID",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?newegg\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4173,7 +4181,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-559",
+      "provider": "adguard-560",
       "paramPattern": "ASID",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?newegg\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4181,7 +4189,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-560",
+      "provider": "adguard-561",
       "paramPattern": "dc_data",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?taboolanews\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4189,7 +4197,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-561",
+      "provider": "adguard-562",
       "paramPattern": "ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bubilet\\.com\\.tr(?::[0-9]+)?(?:[/?#]|$)"
@@ -4197,7 +4205,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-562",
+      "provider": "adguard-563",
       "paramPattern": "af_sub1",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?onelink\\.me(?::[0-9]+)?(?:[/?#]|$)"
@@ -4205,16 +4213,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-563",
-      "paramPattern": "c",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?onelink\\.me(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-564",
-      "paramPattern": "shortlink",
+      "paramPattern": "c",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?onelink\\.me(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -4222,6 +4222,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-565",
+      "paramPattern": "shortlink",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?onelink\\.me(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-566",
       "paramPattern": "s",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?t\\.info\\.telus\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4229,7 +4237,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-566",
+      "provider": "adguard-567",
       "paramPattern": "_rdt_sid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ridibooks\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4237,7 +4245,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-567",
+      "provider": "adguard-568",
       "paramPattern": "_rdt_idx",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ridibooks\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4245,7 +4253,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-568",
+      "provider": "adguard-569",
       "paramPattern": "_rdt_arg",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ridibooks\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4253,7 +4261,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-569",
+      "provider": "adguard-570",
       "paramPattern": "recruited_by_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?change\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -4261,7 +4269,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-570",
+      "provider": "adguard-571",
       "paramPattern": "recruiter",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?change\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -4269,7 +4277,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-571",
+      "provider": "adguard-572",
       "paramPattern": "share_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?change\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -4277,7 +4285,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-572",
+      "provider": "adguard-573",
       "paramPattern": "ads_identity_ads_promo_identity_site_uid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?kuper\\.ru(?::[0-9]+)?(?:[/?#]|$)"
@@ -4285,7 +4293,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-573",
+      "provider": "adguard-574",
       "paramPattern": "ads_identity_ads_promo_identity_placement_uid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?kuper\\.ru(?::[0-9]+)?(?:[/?#]|$)"
@@ -4293,7 +4301,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-574",
+      "provider": "adguard-575",
       "paramPattern": "site",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?fboom\\.me(?::[0-9]+)?(?:[/?#]|$)"
@@ -4301,7 +4309,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-575",
+      "provider": "adguard-576",
       "paramPattern": "wa_ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?usaa\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4309,7 +4317,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-576",
+      "provider": "adguard-577",
       "paramPattern": "origin",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?duck\\.ai(?::[0-9]+)?(?:[/?#]|$)"
@@ -4317,7 +4325,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-577",
+      "provider": "adguard-578",
       "paramPattern": "ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?t\\.ly(?::[0-9]+)?(?:[/?#]|$)"
@@ -4325,7 +4333,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-578",
+      "provider": "adguard-579",
       "paramPattern": "feature",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?musescore\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4333,7 +4341,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-579",
+      "provider": "adguard-580",
       "paramPattern": "utm_unptid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?paypal\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4341,7 +4349,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-580",
+      "provider": "adguard-581",
       "paramPattern": "ppid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?paypal\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4349,7 +4357,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-581",
+      "provider": "adguard-582",
       "paramPattern": "unptid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?paypal\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4357,7 +4365,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-582",
+      "provider": "adguard-583",
       "paramPattern": "unp_tpcid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?paypal\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4365,7 +4373,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-583",
+      "provider": "adguard-584",
       "paramPattern": "page",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?paypal\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4373,7 +4381,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-584",
+      "provider": "adguard-585",
       "paramPattern": "link_ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?paypal\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4381,7 +4389,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-585",
+      "provider": "adguard-586",
       "paramPattern": "rsta",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?paypal\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4389,7 +4397,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-586",
+      "provider": "adguard-587",
       "paramPattern": "cnac",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?paypal\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4397,7 +4405,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-587",
+      "provider": "adguard-588",
       "paramPattern": "pgrp",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?paypal\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4405,7 +4413,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-588",
+      "provider": "adguard-589",
       "paramPattern": "host",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?languagetool\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -4413,7 +4421,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-589",
+      "provider": "adguard-590",
       "paramPattern": "matomo",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?languagetool\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -4421,7 +4429,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-590",
+      "provider": "adguard-591",
       "paramPattern": "trial_status",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?languagetool\\.org(?::[0-9]+)?(?:[/?#]|$)"
@@ -4429,7 +4437,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-591",
+      "provider": "adguard-592",
       "paramPattern": "iid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?time\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4437,7 +4445,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-592",
+      "provider": "adguard-593",
       "paramPattern": "trk",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?aws\\.eu(?::[0-9]+)?(?:[/?#]|$)"
@@ -4445,7 +4453,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-593",
+      "provider": "adguard-594",
       "paramPattern": "trk",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?builder\\.aws\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4453,7 +4461,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-594",
+      "provider": "adguard-595",
       "paramPattern": "trk",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?pages\\.awscloud\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4461,7 +4469,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-595",
+      "provider": "adguard-596",
       "paramPattern": "trk",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?registration\\.awsevents\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4469,7 +4477,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-596",
+      "provider": "adguard-597",
       "paramPattern": "cg_referrer",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?coderpad\\.io(?::[0-9]+)?(?:[/?#]|$)"
@@ -4477,7 +4485,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-597",
+      "provider": "adguard-598",
       "paramPattern": "partner_slug",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ostrovok\\.ru(?::[0-9]+)?(?:[/?#]|$)"
@@ -4485,7 +4493,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-598",
+      "provider": "adguard-599",
       "paramPattern": "partner_extra",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ostrovok\\.ru(?::[0-9]+)?(?:[/?#]|$)"
@@ -4493,7 +4501,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-599",
+      "provider": "adguard-600",
       "paramPattern": "utmToken",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ostrovok\\.ru(?::[0-9]+)?(?:[/?#]|$)"
@@ -4501,7 +4509,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-600",
+      "provider": "adguard-601",
       "paramPattern": "source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?navan\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4509,7 +4517,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-601",
+      "provider": "adguard-602",
       "paramPattern": "dtm_user_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?marriott\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4517,7 +4525,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-602",
+      "provider": "adguard-603",
       "paramPattern": "src",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?tracking\\.narvar\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4525,7 +4533,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-603",
+      "provider": "adguard-604",
       "paramPattern": "c",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?news\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -4533,7 +4541,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-604",
+      "provider": "adguard-605",
       "paramPattern": "entry_point",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?reddit\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4541,7 +4549,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-605",
+      "provider": "adguard-606",
       "paramPattern": "ref_content",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bunjang\\.co\\.kr(?::[0-9]+)?(?:[/?#]|$)"
@@ -4549,7 +4557,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-606",
+      "provider": "adguard-607",
       "paramPattern": "ref_code",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bunjang\\.co\\.kr(?::[0-9]+)?(?:[/?#]|$)"
@@ -4557,7 +4565,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-607",
+      "provider": "adguard-608",
       "paramPattern": "imp_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bunjang\\.co\\.kr(?::[0-9]+)?(?:[/?#]|$)"
@@ -4565,7 +4573,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-608",
+      "provider": "adguard-609",
       "paramPattern": "ref",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?account\\.proton\\.me(?::[0-9]+)?(?:[/?#]|$)"
@@ -4573,7 +4581,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-609",
+      "provider": "adguard-610",
       "paramPattern": "from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?feeder\\.co(?::[0-9]+)?(?:[/?#]|$)"
@@ -4581,7 +4589,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-610",
+      "provider": "adguard-611",
       "paramPattern": "ref",
       "exceptions": [],
       "urlPattern": "ref=shadcn\\.com.*"
@@ -4589,7 +4597,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-611",
+      "provider": "adguard-612",
       "paramPattern": "dicbo",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?petbook\\.de(?::[0-9]+)?(?:[/?#]|$)"
@@ -4597,7 +4605,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-612",
+      "provider": "adguard-613",
       "paramPattern": "cid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?petbook\\.de(?::[0-9]+)?(?:[/?#]|$)"
@@ -4605,7 +4613,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-613",
+      "provider": "adguard-614",
       "paramPattern": "from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?riamo\\.ru(?::[0-9]+)?(?:[/?#]|$)"
@@ -4613,7 +4621,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-614",
+      "provider": "adguard-615",
       "paramPattern": "utml_campaign",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?blog\\.qiita\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4621,7 +4629,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-615",
+      "provider": "adguard-616",
       "paramPattern": "adcopy",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cv-measurement\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4629,7 +4637,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-616",
+      "provider": "adguard-617",
       "paramPattern": "adbnr",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cv-measurement\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4637,7 +4645,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-617",
+      "provider": "adguard-618",
       "paramPattern": "creative",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?cv-measurement\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4645,7 +4653,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-618",
+      "provider": "adguard-619",
       "paramPattern": "clid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ad\\.games\\.dmm\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -4653,7 +4661,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-619",
+      "provider": "adguard-620",
       "paramPattern": "ad",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?rcv\\.ixd\\.dmm\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4661,16 +4669,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-620",
-      "paramPattern": "advertiser",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?rcv\\.ixd\\.dmm\\.com(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-621",
-      "paramPattern": "clid",
+      "paramPattern": "advertiser",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?rcv\\.ixd\\.dmm\\.com(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -4678,6 +4678,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-622",
+      "paramPattern": "clid",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?rcv\\.ixd\\.dmm\\.com(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-623",
       "paramPattern": "advertiser",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?ratel-ad\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4685,16 +4693,8 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-623",
-      "paramPattern": "cid",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?123chat\\.jp/promotion/(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
       "provider": "adguard-624",
-      "paramPattern": "p",
+      "paramPattern": "cid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?123chat\\.jp/promotion/(?::[0-9]+)?(?:[/?#]|$)"
     },
@@ -4702,6 +4702,14 @@
       "kind": "strip-param",
       "source": "adguard",
       "provider": "adguard-625",
+      "paramPattern": "p",
+      "exceptions": [],
+      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?123chat\\.jp/promotion/(?::[0-9]+)?(?:[/?#]|$)"
+    },
+    {
+      "kind": "strip-param",
+      "source": "adguard",
+      "provider": "adguard-626",
       "paramPattern": "id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?netmonet\\.co(?::[0-9]+)?(?:[/?#]|$)"
@@ -4709,7 +4717,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-626",
+      "provider": "adguard-627",
       "paramPattern": "wpid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?netmonet\\.co(?::[0-9]+)?(?:[/?#]|$)"
@@ -4717,7 +4725,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-627",
+      "provider": "adguard-628",
       "paramPattern": "visitId",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?netmonet\\.co(?::[0-9]+)?(?:[/?#]|$)"
@@ -4725,7 +4733,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-628",
+      "provider": "adguard-629",
       "paramPattern": "operation",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?netmonet\\.co(?::[0-9]+)?(?:[/?#]|$)"
@@ -4733,7 +4741,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-629",
+      "provider": "adguard-630",
       "paramPattern": "fm",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?topics\\.smt\\.docomo\\.ne\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -4741,7 +4749,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-630",
+      "provider": "adguard-631",
       "paramPattern": "fm_topics_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?topics\\.smt\\.docomo\\.ne\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -4749,7 +4757,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-631",
+      "provider": "adguard-632",
       "paramPattern": "campaign",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?online\\.nojima\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -4757,7 +4765,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-632",
+      "provider": "adguard-633",
       "paramPattern": "_x_ads_account",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4765,7 +4773,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-633",
+      "provider": "adguard-634",
       "paramPattern": "_x_ads_creative_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4773,7 +4781,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-634",
+      "provider": "adguard-635",
       "paramPattern": "_x_ads_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4781,7 +4789,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-635",
+      "provider": "adguard-636",
       "paramPattern": "_x_ads_set",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4789,7 +4797,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-636",
+      "provider": "adguard-637",
       "paramPattern": "_x_ns_catalog_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4797,7 +4805,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-637",
+      "provider": "adguard-638",
       "paramPattern": "_x_ns_gid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4805,7 +4813,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-638",
+      "provider": "adguard-639",
       "paramPattern": "_x_ns_placement",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4813,7 +4821,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-639",
+      "provider": "adguard-640",
       "paramPattern": "_x_ns_product_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4821,7 +4829,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-640",
+      "provider": "adguard-641",
       "paramPattern": "_x_ns_site_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4829,7 +4837,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-641",
+      "provider": "adguard-642",
       "paramPattern": "_x_ns_source",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4837,7 +4845,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-642",
+      "provider": "adguard-643",
       "paramPattern": "_x_ns_crt_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4845,7 +4853,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-643",
+      "provider": "adguard-644",
       "paramPattern": "_x_bg_adid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4853,7 +4861,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-644",
+      "provider": "adguard-645",
       "paramPattern": "_x_from",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4861,7 +4869,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-645",
+      "provider": "adguard-646",
       "paramPattern": "adg_ctx",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4869,7 +4877,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-646",
+      "provider": "adguard-647",
       "paramPattern": "mrk_rec",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?temu\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4877,7 +4885,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-647",
+      "provider": "adguard-648",
       "paramPattern": "xadid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?bookoffonline\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
@@ -4885,7 +4893,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-648",
+      "provider": "adguard-649",
       "paramPattern": "sv_campaign_id",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?reifen24\\.de(?::[0-9]+)?(?:[/?#]|$)"
@@ -4893,7 +4901,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-649",
+      "provider": "adguard-650",
       "paramPattern": "sv1",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?reifen24\\.de(?::[0-9]+)?(?:[/?#]|$)"
@@ -4901,7 +4909,7 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-650",
+      "provider": "adguard-651",
       "paramPattern": "cid",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?urban-vpn\\.com(?::[0-9]+)?(?:[/?#]|$)"
@@ -4909,18 +4917,10 @@
     {
       "kind": "strip-param",
       "source": "adguard",
-      "provider": "adguard-651",
+      "provider": "adguard-652",
       "paramPattern": "src",
       "exceptions": [],
       "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?carviewform\\.yahoo\\.co\\.jp(?::[0-9]+)?(?:[/?#]|$)"
-    },
-    {
-      "kind": "strip-param",
-      "source": "adguard",
-      "provider": "adguard-652",
-      "paramPattern": "l",
-      "exceptions": [],
-      "urlPattern": "^https?:\\/\\/([^/?#]+\\.)?mynoise\\.net(?::[0-9]+)?(?:[/?#]|$)"
     },
     {
       "kind": "strip-param",
