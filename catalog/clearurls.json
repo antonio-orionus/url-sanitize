@@ -1,11 +1,11 @@
 {
-  "version": "223918aea9bd",
-  "generatedAt": "2026-12-08T15:39:21.962Z",
+  "version": "09b335cb25ad",
+  "generatedAt": "2026-12-12T19:46:48.896Z",
   "sources": [
     {
       "name": "clearurls",
-      "version": "223918aea9bd",
-      "hash": "223918aea9bd2a78e78819c6f54f76845ee05bf74037bfcd7211a0e0e47001c8",
+      "version": "09b335cb25ad",
+      "hash": "09b335cb25adfc4e9fa27355972c6809f67a3dad11486da675a4b676d47e5565",
       "license": "LGPL-3.0-only",
       "upstream": "https://rules2.clearurls.xyz/data.minify.json"
     }
@@ -4690,6 +4690,17 @@
       "provider": "youtube",
       "urlPattern": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?(youtube\\.com|youtu\\.be)",
       "paramPattern": "gclid",
+      "exceptions": [
+        "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?youtube\\.com\\/signin\\?.*?"
+      ],
+      "isReferralMarketing": false
+    },
+    {
+      "kind": "strip-param",
+      "source": "clearurls",
+      "provider": "youtube",
+      "urlPattern": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?(youtube\\.com|youtu\\.be)",
+      "paramPattern": "is",
       "exceptions": [
         "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?youtube\\.com\\/signin\\?.*?"
       ],
