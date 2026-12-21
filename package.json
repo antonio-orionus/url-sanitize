@@ -30,14 +30,14 @@
   },
   "devDependencies": {
     "ajv": "8.20.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@url-sanitize/adguard": "workspace:*",
     "@url-sanitize/brave": "workspace:*",
     "@url-sanitize/clearurls": "workspace:*",
     "@url-sanitize/core": "workspace:*",
     "@url-sanitize/firefox": "workspace:*",
     "@url-sanitize/merged": "workspace:*",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
