@@ -1,11 +1,11 @@
 {
-  "version": "09b335cb25ad",
-  "generatedAt": "2026-12-12T19:46:48.896Z",
+  "version": "3af57750a5f5",
+  "generatedAt": "2026-12-26T11:04:09.322Z",
   "sources": [
     {
       "name": "clearurls",
-      "version": "09b335cb25ad",
-      "hash": "09b335cb25adfc4e9fa27355972c6809f67a3dad11486da675a4b676d47e5565",
+      "version": "3af57750a5f5",
+      "hash": "3af57750a5f5f9c81dc3da7d2a0d705456d84e475667f7c945549d7fa4e54f93",
       "license": "LGPL-3.0-only",
       "upstream": "https://rules2.clearurls.xyz/data.minify.json"
     }
@@ -1273,28 +1273,6 @@
       "provider": "google",
       "urlPattern": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}",
       "paramPattern": "sei",
-      "exceptions": [
-        "^https?:\\/\\/mail\\.google\\.com\\/mail\\/u\\/",
-        "^https?:\\/\\/accounts\\.google\\.com\\/o\\/oauth2\\/",
-        "^https?:\\/\\/accounts\\.google\\.com\\/signin\\/oauth\\/",
-        "^https?:\\/\\/(?:docs|accounts)\\.google(?:\\.[a-z]{2,}){1,}",
-        "^https?:\\/\\/([a-z0-9-\\.])*(chat|drive)\\.google\\.com\\/videoplayback",
-        "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}(?:\\/upload)?\\/drive\\/",
-        "^https?:\\/\\/news\\.google\\.com.*\\?hl=.",
-        "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}\\/s\\?tbm=map.*?gs_[a-z]*=.",
-        "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}\\/(?:complete\\/search|setprefs|searchbyimage)",
-        "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}\\/(?:appsactivity|aclk\\?)",
-        "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}\\/safe[-]?browsing\\/([^&]+)",
-        "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}\\/async\\/.*"
-      ],
-      "isReferralMarketing": false
-    },
-    {
-      "kind": "strip-param",
-      "source": "clearurls",
-      "provider": "google",
-      "urlPattern": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}",
-      "paramPattern": "sa",
       "exceptions": [
         "^https?:\\/\\/mail\\.google\\.com\\/mail\\/u\\/",
         "^https?:\\/\\/accounts\\.google\\.com\\/o\\/oauth2\\/",
