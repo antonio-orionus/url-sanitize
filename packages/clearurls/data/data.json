@@ -127,7 +127,6 @@
         "dcr",
         "ie",
         "sei",
-        "sa",
         "dpr",
         "btn[a-z]*",
         "usg",
