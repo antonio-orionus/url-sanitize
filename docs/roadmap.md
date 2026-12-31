@@ -28,7 +28,7 @@ deferred list below.
 
 The adoption rule is blunt: meet people in their package manager, but run the same native core wherever possible.
 
-1. **Everywhere install** — crates.io, PyPI, GitHub Release binaries, Homebrew, Scoop, and CI/container environments should land on one native binary; npm stays pure TypeScript until native npm packages are worth the extra registry overhead. Winget was submitted on 2026-11-07 (microsoft/winget-pkgs#473950); AUR and distro packages stay demand-driven.
+1. **Everywhere install** — crates.io, PyPI, GitHub Release binaries, Homebrew, winget, Scoop, and CI/container environments should land on one native binary; npm stays pure TypeScript until native npm packages are worth the extra registry overhead. winget has listed it since 2026-12-31 (microsoft/winget-pkgs#473950); AUR and distro packages stay demand-driven.
 2. **Agent-native output** — structured JSON, deterministic output, and explainable matches make this usable by agents without scraping terminal text.
 3. **Correctness + explainability** — never break a URL silently; report which param, redirect provider, or block rule fired.
 4. **Fresh rules with permissive engine licensing** — daily-synced ClearURLs-compatible data, MIT engine, no AGPL lock-in.
@@ -66,7 +66,7 @@ files.
 
 Engine decisions:
 
-- The Rust `url-sanitize-core` crate is the canonical native core for the Rust CLI, PyPI package, Homebrew/Scoop packages, GitHub Release binaries, and CI/container wrappers. Winget and any future package should use the same native core.
+- The Rust `url-sanitize-core` crate is the canonical native core for the Rust CLI, PyPI package, Homebrew/winget/Scoop packages, GitHub Release binaries, and CI/container wrappers. Any future package should use the same native core.
 - The pure TypeScript engine remains first-class. JS users should not be forced into WASM or native binaries for ordinary library use.
 - The conformance corpus is the law. TypeScript, Rust, the Python wrapper, and native launchers must agree on behavior or CI fails.
 - Language packages are adoption channels, not excuses to fork behavior. Prefer packaging or invoking the native binary over maintaining another sanitizer implementation.
@@ -348,7 +348,7 @@ None of the launch channels has been used as of 2026-11-07: no Show HN, r/typesc
 lobste.rs or fediverse post, and nothing filed with the ClearURLs maintainers (to ask
 for their blessing and a link from their docs). Since new work waits for demand, a
 missing announcement also means missing demand signal. Listing pull requests opened on
-2026-11-07: winget (microsoft/winget-pkgs#473950) and awesome-cli-apps-in-a-csv
-(toolleeo/awesome-cli-apps-in-a-csv#613) await review. awesome-privacy declined it the
+2026-11-07: winget (microsoft/winget-pkgs#473950) merged on 2026-12-31;
+awesome-cli-apps-in-a-csv (toolleeo/awesome-cli-apps-in-a-csv#613) awaits review. awesome-privacy declined it the
 same day (Lissy93/awesome-privacy#890): that list is for end users, and it already has
 ClearURLs.

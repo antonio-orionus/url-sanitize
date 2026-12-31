@@ -17,7 +17,7 @@ The `license` field of each package uses the SPDX expression in the second colum
 | `@url-sanitize/cli` | **MIT** | Wraps `core` + `merged`. CLI tool itself is fresh code. |
 | `@url-sanitize/fetch` | **MIT** | Network + hash-verify utilities. Fresh code. |
 | `url-sanitize-core` (crate) | **MIT** | Rust engine. No rule data. |
-| `url-sanitize` (crate, native binary, Homebrew, Scoop, release archives) | **MIT AND LGPL-3.0-only AND MPL-2.0** | The binary embeds the default catalog: ClearURLs (LGPL-3.0) plus Brave and Firefox (MPL-2.0). Archives ship `LICENSE`, `NOTICE` and `LICENSES/`. |
+| `url-sanitize` (crate, native binary, Homebrew, winget, Scoop, release archives) | **MIT AND LGPL-3.0-only AND MPL-2.0** | The binary embeds the default catalog: ClearURLs (LGPL-3.0) plus Brave and Firefox (MPL-2.0). Archives ship `LICENSE`, `NOTICE` and `LICENSES/`. |
 | `url-sanitize` (PyPI) | **MIT** | Wrapper that runs a separately installed binary. Ships no rule data. |
 | `@url-sanitize/action` | **MIT** | Deferred downstream Action wrapping CLI if demand appears. Fresh code. |
 
