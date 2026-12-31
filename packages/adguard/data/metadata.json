@@ -1,7 +1,7 @@
 {
-  "version": "181b49bb538a",
-  "hash": "181b49bb538aa5274ca85421c4ccbd6e811f3c70112702e10deb38f89e2b2ea7",
-  "fetchedAt": "2026-12-29T12:45:58.001Z",
+  "version": "f0aa98daa901",
+  "hash": "f0aa98daa9012c4158848d51ddccc4de04c2c44a37f985228664659d759c9454",
+  "fetchedAt": "2026-12-31T12:27:44.401Z",
   "upstream": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_17_TrackParam/filter.txt",
   "license": "GPL-3.0-only"
 }
