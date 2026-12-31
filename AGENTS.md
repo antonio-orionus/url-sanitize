@@ -78,6 +78,7 @@ Publish is automated from version-bump PRs and `v*` tags:
 - PyPI uses trusted publishing with the `pypi` GitHub environment.
 - GitHub Releases receive native archives, SHA256SUMS, and installer scripts for Linux x64/ARM64, macOS Apple Silicon/Intel, and Windows x64.
 - Homebrew and Scoop metadata are rendered from the published `SHA256SUMS` and pushed to the configured tap/bucket repos.
+- `publish-winget` opens a PR on `microsoft/winget-pkgs` with the `WINGET_TOKEN` secret (classic token, `public_repo`); if it expires, replace the secret and re-run the job.
 - Public release smoke verifies npm, crates.io, PyPI, GitHub Release assets, Homebrew, and Scoop after publishing.
 
 No long-lived registry token should be required after trusted publishers are configured.

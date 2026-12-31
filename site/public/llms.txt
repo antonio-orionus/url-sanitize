@@ -18,6 +18,7 @@ Key facts:
 npx @url-sanitize/cli "https://example.com/?utm_source=x"   # no install, needs Node.js
 npm install -g @url-sanitize/cli                             # TypeScript CLI
 brew install antonio-orionus/url-sanitize/url-sanitize       # macOS, Linux
+winget install AntonioOrionus.UrlSanitize                    # Windows
 scoop bucket add url-sanitize https://github.com/antonio-orionus/scoop-url-sanitize
 scoop install url-sanitize                                   # Windows
 cargo install url-sanitize                                   # native CLI from source

@@ -80,14 +80,19 @@ The Python package shells out to the native CLI binary, so install `url-sanitize
 | Any OS with Rust | `cargo install url-sanitize` | Builds from crates.io |
 | Linux x64 / ARM64 | Shell installer | Installs native binary and verifies `SHA256SUMS` |
 | macOS Apple Silicon / Intel | Shell installer | Installs native binary and verifies `SHA256SUMS` |
+| Windows x64 | `winget install AntonioOrionus.UrlSanitize` | Installs native binary; a new version arrives once Microsoft merges it |
 | Windows x64 | PowerShell installer | Installs native binary and verifies `SHA256SUMS` |
 | Windows ARM64 | `npx @url-sanitize/cli "..."` | Native release archives not yet published |
 | Python | `pip install url-sanitize` + native CLI | Python shells out to `url-sanitize` on `PATH`, or `URL_SANITIZE_BIN` |
 
-### Homebrew and Scoop
+### Homebrew, winget and Scoop
 
 ```sh
 brew install antonio-orionus/url-sanitize/url-sanitize
+```
+
+```powershell
+winget install AntonioOrionus.UrlSanitize
 ```
 
 ```powershell
@@ -95,7 +100,7 @@ scoop bucket add url-sanitize https://github.com/antonio-orionus/scoop-url-sanit
 scoop install url-sanitize
 ```
 
-Homebrew supports macOS Apple Silicon/Intel and Linux x64/ARM64. Scoop supports Windows x64. Release automation renders Homebrew and Scoop metadata from the published `SHA256SUMS`; validation fixtures are kept at [`Formula/url-sanitize.rb`](Formula/url-sanitize.rb) and [`bucket/url-sanitize.json`](bucket/url-sanitize.json).
+Homebrew supports macOS Apple Silicon/Intel and Linux x64/ARM64. winget and Scoop support Windows x64. Release automation renders Homebrew and Scoop metadata from the published `SHA256SUMS`; validation fixtures are kept at [`Formula/url-sanitize.rb`](Formula/url-sanitize.rb) and [`bucket/url-sanitize.json`](bucket/url-sanitize.json).
 
 ### CI and Containers
 
@@ -302,10 +307,12 @@ println!("{}", serde_json::to_string(&result)?);
 - `sync-clearurls.yml` — syncs upstream rule sources daily and opens a version-bump PR when rules change.
 - `release-dry-run.yml` — builds the release matrix on PRs, assembles archives, renders Homebrew/Scoop metadata, and validates installer/package-manager syntax before merge.
 - `auto-tag.yml` — verifies release metadata, creates annotated tags after version bumps land on `main`, and dispatches `release.yml`.
-- `release.yml` — publishes npm packages, Rust crates, PyPI package, native GitHub Release assets, Homebrew/Scoop metadata, and runs public smoke tests from `v*` tags.
+- `release.yml` — publishes npm packages, Rust crates, PyPI package, native GitHub Release assets, Homebrew/Scoop metadata, submits the version to winget, and runs public smoke tests from `v*` tags.
 - `post-release-smoke.yml` — available for manual public smoke reruns against an already-published version.
 
 Publishing to Homebrew tap and Scoop bucket repositories requires a `PACKAGING_REPO_TOKEN` secret. The optional `HOMEBREW_TAP_REPO` and `SCOOP_BUCKET_REPO` repository variables override defaults (`antonio-orionus/homebrew-url-sanitize` and `antonio-orionus/scoop-url-sanitize`). If the token is absent, release automation skips external package-manager publication.
+
+Submitting to winget requires a `WINGET_TOKEN` secret: a classic personal access token with the `public_repo` scope, which `wingetcreate` uses to open a pull request on `microsoft/winget-pkgs`. Without it, the release skips winget.
 
 ## Docs
 
@@ -328,7 +335,7 @@ Publishing to Homebrew tap and Scoop bucket repositories requires a `PACKAGING_R
 - **v2.1** — security hardening across engines, CLIs, Python wrapper, runtime fetch and release CI; `keep-param` rules for AdGuard allowlists ✓
 - **v2.2** — AdGuard (GPL-3.0 data) leaves the default catalog and becomes opt-in; every artifact declares the licenses of the data it ships ✓
 - **v2.3** — Brave's query filter and clean-URLs lists join the default catalog ✓
-- **Deferred** — GitHub Action, MCP, AUR/Winget/distro packages, native npm packages, WASM, in-process Python bindings
+- **Deferred** — GitHub Action, MCP, AUR/distro packages, native npm packages, WASM, in-process Python bindings
 
 ## Development
 
